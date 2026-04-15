@@ -10,8 +10,14 @@ its a 6 key pad featuring 3 hall effect and 3 mechanical switches with a rotary 
 ## CAD Model:
 right now its a hot glue type of model 💀 i still dont know how to put screw hole in the 3d model
 the model was made in onshape
+![alt text](image/preview.png)
 ## PCB
 The pcb was made with kicad!! Heres the image of it
+![alt text](image/pcb.png)
+
+## FIRMWARE/SOFTWARE?
+ make with zmk, will bug fix once i got the board
+
 ## BOM:
 - 4x 1N4148 diode
 - 1x SSD1306-0.91-OLED-4pin-128x32 screen
