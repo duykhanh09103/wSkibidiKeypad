@@ -1,6 +1,6 @@
 ﻿Designator,Footprint,Quantity,Value,LCSC Part #
 "D1, D2, D3, D4",DO-35_BD2.0-L4.0-P8.00-D0.5-FD,4,1N4148_C258182,C258182
-"HE1, HE2, HE3",SW_Cherry_MX_1.00u_PCB,3,HE_SWITCH,
+"HE1, HE2, HE3",17df123d-e485-42b5-89c8-4bbcd1b4698c,3,,
 J1,SSD1306-0.91-OLED-4pin-128x32,1,Screen,
 "SW1, SW2, SW3",SW_Cherry_MX_1.00u_PCB,3,SW_Push,
 SW4,RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm,1,RotaryEncoder_Switch,
