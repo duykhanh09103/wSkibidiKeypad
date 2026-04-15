@@ -13,6 +13,7 @@ the model was made in onshape
 ![alt text](image/case.png)
 ## PCB
 The pcb was made with kicad!! Heres the image of it
+watch it live with [kicanvas](https://kicanvas.org/?repo=https%3A%2F%2Fgithub.com%2Fduykhanh09103%2FwSkibidiKeypad%2Ftree%2Fmain%2Fpcb)!!
 ![alt text](image/pcb.png)
 
 ## FIRMWARE/SOFTWARE?
