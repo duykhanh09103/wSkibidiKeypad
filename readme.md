@@ -9,7 +9,7 @@ its a 6 key pad featuring 3 hall effect and 3 mechanical switches with a rotary 
 - [Zmk Studios](https://zmk.studio/) support!
 ## CAD Model:
 right now its a hot glue type of model 💀 i still dont know how to put screw hole in the 3d model
-the model was made in onshape
+the model was made in [onshape](https://cad.onshape.com/documents/977a8d010ba4b73465b874be/)
 ![alt text](image/case.png)
 ## PCB
 The pcb was made with kicad!! Heres the image of it
